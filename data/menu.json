@@ -44,17 +44,17 @@
     "note": "",
     "items": [
       {
-        "name": "Food Specials - Tiramisu Banana Bread - 270, Tiramisu French Toast - 430",
+        "name": "Food Specials - Tiramisu Banana Bread - 350, Tiramisu French Toast - 430",
         "price": "",
         "desc": "These are outside our regular menu."
       },
       {
-        "name": "Beverage Specials - Cold brew, cinnamon latte, Orange Matcha Mojito - 250, Strawberry matcha cloud, espresso sunrise, peach iced tea, espresso sunrise",
+        "name": "Beverage Specials - Cold brew, cinnamon latte, Orange Matcha Mojito - 250, Strawberry matcha cloud, espresso sunrise, hot mocha",
         "price": "",
         "desc": "Enjoy our beverage specials"
       },
       {
-        "name": "Dessert Specials - Tiramisu Banana Bread",
+        "name": "Dessert Specials - Tiramisu Banana Bread, brownie affogato",
         "price": "",
         "desc": "Enjoy our special dessert today!"
       }
