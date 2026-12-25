@@ -40,23 +40,23 @@
   },
   "specials": {
     "active": true,
-    "title": "Specials of the day!",
+    "title": "Christmas Special Secret Menu!",
     "note": "",
     "items": [
       {
-        "name": "Food Specials - Tiramisu Banana Bread - 350, Tiramisu French Toast - 430",
+        "name": "Food Specials - Cream of chicken soup - 220, Thenthuk (veg/chicken), Chocolate Fondue (to share) - 450, Banana Bread Tiramisu - 350, Tiramisu French Toast - 430",
         "price": "",
-        "desc": "These are outside our regular menu."
+        "desc": "Most of these are available only for the holiday season, outside our regular menu."
       },
       {
-        "name": "Beverage Specials - Cold brew, cinnamon latte, Orange Matcha Mojito - 250, Strawberry matcha cloud, espresso sunrise, hot mocha",
+        "name": "Beverage Specials - Christmas spiced latte - 230, Xmas spiced Cold brew - 260, Xmas virgin Hot Toddy - 350, Brown Butter Hot chocolate - 260, Xmas spiced Mocha - 270",
         "price": "",
-        "desc": "Enjoy our beverage specials"
+        "desc": "Enjoy our Christmas special beverages!"
       },
       {
-        "name": "Dessert Specials - Tiramisu Banana Bread, brownie affogato",
+        "name": "Dessert Specials - Tiramisu Hot Chocolate - 380, brownie affogato - 280",
         "price": "",
-        "desc": "Enjoy our special dessert today!"
+        "desc": "Enjoy our Xmas special dessert!"
       }
     ]
   },
