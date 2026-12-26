@@ -40,7 +40,7 @@
   },
   "specials": {
     "active": true,
-    "title": "Christmas Special Secret Menu!",
+    "title": "Holiday Special Secret Menu!",
     "note": "",
     "items": [
       {
@@ -51,7 +51,7 @@
       {
         "name": "Beverage Specials - Christmas spiced latte - 230, Xmas spiced Cold brew - 260, Xmas virgin Hot Toddy - 350, Brown Butter Hot chocolate - 260, Xmas spiced Mocha - 270",
         "price": "",
-        "desc": "Enjoy our Christmas special beverages!"
+        "desc": "Enjoy our Winter special beverages!"
       },
       {
         "name": "Dessert Specials - Tiramisu Hot Chocolate - 380, brownie affogato - 280",
@@ -227,12 +227,37 @@
             {
               "name": "Beverage Add-ons",
               "price": "",
-              "desc": "· Hazelnut, caramel, or honey syrup - ₹50\n· Decaf beans (Zero caffeine) - ₹80\n· Vegan milk (almond, oat) ₹80",
+              "desc": "· Christmas Spiced Syrup (Housemade) - 50\n· Hazelnut, caramel, or honey syrup - ₹50\n· Decaf beans (Zero caffeine) - ₹80\n· Vegan milk (almond, oat) ₹80",
               "tag": "",
               "variants": [],
               "addon": "",
               "soldOut": false,
-              "hidden": false
+              "hidden": false,
+              "group": "Add-ons"
+            },
+            {
+              "name": "Cascara Sunset",
+              "price": "190",
+              "desc": "Cascara is the dried outer fruit of a coffee cherry. This is a refreshing blend of cascara, orange, lemon and honey, topped with sparkling soda. Fruity, citrusy and delightfully refreshing.",
+              "tag": "",
+              "variants": [],
+              "addon": "",
+              "image": "",
+              "soldOut": false,
+              "hidden": false,
+              "group": "Cascara (Coffee Fruit)"
+            },
+            {
+              "name": "Cascara spiced honey tea (hot or cold)",
+              "price": "220",
+              "desc": "A warming infusion of cascara (dried coffee cherry husks), blended with aromatic winter spices, honey and a hint of lime. Comforting, fragrant and perfect for chilly days.",
+              "tag": "",
+              "variants": [],
+              "addon": "",
+              "image": "",
+              "soldOut": false,
+              "hidden": false,
+              "group": "Cascara (Coffee Fruit)"
             }
           ]
         },
@@ -446,6 +471,17 @@
           "photo": "",
           "items": [
             {
+              "name": "Chocolate Fondue",
+              "price": "450",
+              "desc": "Warm, velvety melted chocolate served with fresh fruits, marshmallows and sweet bites for the perfect indulgent treat.",
+              "tag": "House Signature",
+              "variants": [],
+              "addon": "",
+              "image": "",
+              "soldOut": false,
+              "hidden": false
+            },
+            {
               "name": "Velvet Hot Chocolate",
               "price": "₹240",
               "desc": "Rich, velvety hot chocolate crowned with chilled cream — silky, indulgent, and perfectly balanced.",
@@ -503,6 +539,27 @@
               "hidden": false
             },
             {
+              "name": "Crispy Fried Prawn",
+              "price": "₹450",
+              "desc": "Crispy golden prawns, lightly seasoned and fried to perfection, served with a zesty house dip.",
+              "tag": "",
+              "variants": [],
+              "addon": "",
+              "soldOut": false,
+              "hidden": false
+            },
+            {
+              "name": "Chocolate Fondue",
+              "price": "450",
+              "desc": "Warm, velvety melted chocolate served with fresh fruits, marshmallows and sweet bites for the perfect indulgent treat.",
+              "tag": "House Signature",
+              "variants": [],
+              "addon": "",
+              "image": "",
+              "soldOut": false,
+              "hidden": false
+            },
+            {
               "name": "Himalayan Chicken",
               "price": "₹280",
               "desc": "Mountain-style chicken starter infused with Himalayan herbs and spices.",
@@ -553,16 +610,6 @@
               "tag": "",
               "variants": [],
               "addon": "Add-on ₹80 each: bacon, ham, salami, mozzarella",
-              "soldOut": false,
-              "hidden": false
-            },
-            {
-              "name": "Crispy Fried Prawn",
-              "price": "₹450",
-              "desc": "Crispy golden prawns, lightly seasoned and fried to perfection, served with a zesty house dip.",
-              "tag": "",
-              "variants": [],
-              "addon": "",
               "soldOut": false,
               "hidden": false
             },
@@ -709,12 +756,13 @@
             },
             {
               "name": "Soup",
-              "price": "₹140 / ₹170",
-              "desc": "Manchow, hot and sour, sweet corn, or clear.",
+              "price": "₹140/₹170/₹220",
+              "desc": "· Manchow\n· Hot and sour\n· Cream of chicken - 220\n· Cream of Mushroom - 220",
               "tag": "",
               "variants": [
                 "Veg",
-                "Chicken"
+                "Chicken",
+                "Cream Soups"
               ],
               "addon": "",
               "soldOut": false,
@@ -906,6 +954,17 @@
           "intro": "Something sweet, something warm, and a few things worth taking home.",
           "photo": "assets/photos/desserts.jpg",
           "items": [
+            {
+              "name": "Chocolate Fondue",
+              "price": "450",
+              "desc": "Warm, velvety melted chocolate served with fresh fruits, marshmallows and sweet bites for the perfect indulgent treat.",
+              "tag": "House Signature",
+              "variants": [],
+              "addon": "",
+              "image": "",
+              "soldOut": false,
+              "hidden": false
+            },
             {
               "name": "Sizzling Brownie with Ice Cream",
               "price": "₹360",
