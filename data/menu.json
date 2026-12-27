@@ -268,6 +268,17 @@
           "photo": "assets/photos/tea-matcha.jpg",
           "items": [
             {
+              "name": "Red Wine Tea ",
+              "price": "190",
+              "desc": "",
+              "tag": "",
+              "variants": [],
+              "addon": "",
+              "image": "",
+              "soldOut": false,
+              "hidden": false
+            },
+            {
               "name": "Silver Needle White Tea",
               "price": "₹299 / ₹700",
               "desc": "Handpicked tender buds — silky, delicate, and naturally sweet. High in antioxidants, low in caffeine. The true luxury of teas.",
